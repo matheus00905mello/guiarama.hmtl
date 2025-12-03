@@ -1,0 +1,113 @@
+        /* Cores e Estilos Simples */
+        :root {
+            --cor-principal: #007bff;
+            /* Azul Básico */
+            --cor-fundo: #f8f9fa;
+            /* Cinza Claro */
+            --cor-texto: #343a40;
+            /* Cinza Escuro */
+            --fonte-padrao: Arial, sans-serif;
+        }
+
+        /* Estilo do Corpo */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: var(--fonte-padrao);
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+        }
+
+        /* Área central do conteúdo */
+        .container {
+            max-width: 960px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: var(--cor-principal);
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        /* Navegação */
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            margin: 0 5px;
+            border-radius: 5px;
+            transition: background-color 0.2s;
+        }
+
+        nav a:hover {
+            background-color: #0056b3;
+        }
+
+        /* Seções */
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Títulos */
+        h2 {
+            color: var(--cor-principal);
+            border-bottom: 2px solid var(--cor-fundo);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: var(--cor-principal);
+            font-size: 1.25rem;
+            margin-top: 20px;
+        }
+
+        /* Grid de Cards (Usando Flexbox Simples) */
+        .card-grid {
+            display: flex;
+            flex-direction: column;
+            /* Empilha no mobile */
+            gap: 20px;
+        }
+
+        .card {
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            max-height: 150px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--cor-texto);
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 120px;
+            font-size: 0.8rem;
+        }
