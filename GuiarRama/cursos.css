@@ -1,0 +1,272 @@
+/* Cores básicas */
+:root {
+    --azul: #4361ee;
+    --roxo: #7209b7;
+    --cinza-claro: #f8f9fa;
+    --cinza-escuro: #343a40;
+    --branco: #ffffff;
+}
+
+/* Estilos gerais */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--cinza-claro);
+    color: var(--cinza-escuro);
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--azul);
+    color: var(--branco);
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 40px 0 30px;
+}
+
+.hero h2 {
+    color: var(--azul);
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: var(--cinza-escuro);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Seções */
+.cursos-section {
+    margin: 50px 0;
+}
+
+.section-title {
+    color: var(--azul);
+    border-bottom: 3px solid var(--azul);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-subtitle {
+    color: var(--roxo);
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+/* Grid de Cursos */
+.cursos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* Cards de Curso */
+.curso-card {
+    background-color: var(--branco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    border: 1px solid var(--cinza-borda);
+}
+
+.curso-card.premium {
+    border: 2px solid var(--amarelo);
+}
+
+.curso-header {
+    background-color: var(--azul-claro);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.curso-categoria {
+    background-color: var(--azul);
+    color: var(--branco);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.curso-gratis {
+    background-color: var(--verde);
+    color: var(--branco);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.curso-preco {
+    background-color: var(--amarelo);
+    color: var(--branco);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.curso-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.curso-content {
+    padding: 20px;
+}
+
+.curso-content h3 {
+    color: var(--roxo);
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.curso-desc {
+    color: var(--cinza-escuro);
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.curso-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--cinza-borda);
+}
+
+.curso-info span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--azul);
+    font-size: 0.9rem;
+}
+
+.curso-topics {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.curso-topics li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #eee;
+    font-size: 0.9rem;
+}
+
+.curso-topics li:last-child {
+    border-bottom: none;
+}
+
+.curso-footer {
+    padding: 0 20px 20px;
+}
+
+.curso-btn {
+    display: block;
+    text-align: center;
+    background-color: var(--azul);
+    color: var(--branco);
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+
+/* Dicas */
+.dicas-section {
+    margin: 60px 0 40px;
+}
+
+.dicas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.dica-card {
+    background-color: var(--branco);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-top: 4px solid var(--azul);
+    transition: transform 0.3s;
+}
+
+.dica-card i {
+    font-size: 2.5rem;
+    color: var(--azul);
+    margin-bottom: 15px;
+}
+
+.dica-card h3 {
+    color: var(--roxo);
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.dica-card p {
+    color: var(--cinza-escuro);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+footer {
+    color: black;
+    text-align: center;
+}

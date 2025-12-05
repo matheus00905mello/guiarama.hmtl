@@ -1,0 +1,231 @@
+/* Cores básicas */
+:root {
+    --azul: #4361ee;
+    --roxo: #7209b7;
+    --cinza-claro: #f8f9fa;
+    --cinza-escuro: #343a40;
+    --branco: #ffffff;
+}
+
+/* Estilos gerais */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--cinza-claro);
+    color: var(--cinza-escuro);
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--azul);
+    color: var(--branco);
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 40px 0 30px;
+}
+
+.hero h2 {
+    color: var(--azul);
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: var(--cinza-escuro);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Grid de Referências */
+.referencias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+
+/* Cards de Referência */
+.ref-card {
+    background-color: var(--branco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid var(--cinza-borda);
+    display: flex;
+    flex-direction: column;
+}
+
+.ref-header {
+    background: linear-gradient(135deg, var(--azul), var(--roxo));
+    color: var(--branco);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ref-header h3 {
+    margin: 0;
+    font-size: 1.4rem;
+}
+
+.ref-number {
+    background-color: var(--branco);
+    color: var(--azul);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.ref-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.ref-content {
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.ref-content h4 {
+    color: var(--roxo);
+    margin-top: 0;
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--cinza-borda);
+    padding-bottom: 10px;
+}
+
+/* Lista de Links */
+.ref-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ref-links li {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.ref-links li:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.ref-links a {
+    color: var(--azul);
+    text-decoration: none;
+    display: block;
+    padding: 8px 10px;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+/* Recursos Adicionais */
+.recursos-adicionais {
+    margin: 60px 0 40px;
+    padding: 30px;
+    background-color: var(--branco);
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.recursos-adicionais h2 {
+    color: var(--azul);
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.recursos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.recurso-item {
+    background-color: #f8f9ff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid var(--verde);
+}
+
+.recurso-item h3 {
+    color: var(--roxo);
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.2rem;
+}
+
+.recurso-item ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0;
+}
+
+.recurso-item li {
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #ddd;
+}
+
+.recurso-item li:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+footer {
+    color: black;
+    text-align: center;
+}
